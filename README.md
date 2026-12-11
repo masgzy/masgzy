@@ -39,21 +39,15 @@ class Masgzy:
 
 ## 🛠️ 技术栈
 
-(大概率是Vibe coding用的技术栈?)
-
-<!-- shields.io 直出，加/删徽章：复制一行改文字和 logo 名（logo 速查见《组件替换菜单.md》） -->
+<!-- shields.io 直出，加/删徽章：复制一行改文字和 logo 名 -->
 <p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3" alt="CSS" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go" alt="Go" />
-  <img src="https://img.shields.io/badge/C-555555?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+[  <img src="https://img.shields.io/badge/Vibe%20Coding-F7DF1E?style=for-the-badge&logoColor=black" alt="VibeCoding" />
   <br/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python" alt="Python" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git" alt="Git" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode" alt="VS Code" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode" alt="VS Code" />]
 </p>
 
 ## 📊 GitHub 统计
