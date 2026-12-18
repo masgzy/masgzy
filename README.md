@@ -23,4 +23,4 @@
   <img src="./assets/donate.png" alt="赞赏码" width="220" />
 </p>
 
-<p align="center"><sub>谢谢支持！这份心意会变成我继续做点有趣东西的动力 ☕</sub></p>
+<p align="center"><sub>谢谢支持！你的心意会帮忙分担域名和 API 开销 ☕</sub></p>
